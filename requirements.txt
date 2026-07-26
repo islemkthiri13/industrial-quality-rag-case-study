@@ -1,0 +1,2 @@
+# Documentation-only case study; development checks use pytest and Ruff.
+
